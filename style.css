@@ -1,0 +1,126 @@
+body{
+    background-color: rgb(200, 222, 229);
+}
+.homepage {
+    height: 100vh;
+    width: 100vw;
+    background-color: #92ca87;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    box-sizing: border-box;
+}
+.home-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover; 
+    border-radius: 20px;
+    margin-right: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.homecontiner{        
+    margin-right:auto;
+    text-shadow: 1px 0.4px black;
+    font-family:Roboto;
+}
+
+.Education{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Roboto;
+    margin-bottom: 10px;
+    background-color:grey;
+      
+}
+
+.class-10{
+    height: 450px;
+    width: 600px;
+    background-image: url("school.jpeg");
+    background-size: cover;
+    margin: 20px;
+    text-align: center; 
+    font-size: 25px;
+    color:rgb(255, 226, 226);
+    text-shadow: 1px 0.4px black;   
+    border-radius: 15px;
+
+}
+
+.class-12{
+    height: 450px;
+    width: 600px;
+    background-image: url("college.jpeg");
+    background-size: cover;
+    margin: 20px;
+    text-align: center; 
+    font-size: 23px;
+    color:rgb(0, 0, 0);
+    text-shadow: 1px 0.4px black;  
+    border-radius: 15px;
+}
+
+.class-BTech{
+    height: 450px;
+    width: 600px;
+    background-image: url("download.jpeg");
+     background-size: cover;
+    margin: 20px;
+    text-align: center; 
+    font-size: 25px;
+    color:rgb(249, 247, 247);
+    text-shadow: 0.7px 1px rgb(0, 0, 0);
+    border-radius: 15px;
+}
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 600px; 
+    margin: 20px auto;
+    background-color:lightgreen;
+  }
+
+.skill-box {
+    flex: 1 1 45%; 
+    background-color: green; 
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    cursor: default;
+  }
+  h2 {
+    max-width: 600px;
+    margin: 20px auto 10px;
+  }
+  .skills-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1300px;
+  margin: 0 auto;
+  flex-wrap: wrap; 
+}
+.Contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Sans serif;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color:lightcoral;
+      
+}
+.icons{
+    color:black;
+    margin: 25px;
+}
+.h1{
+    text-align:center;
+}
